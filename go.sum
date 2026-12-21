@@ -1,7 +1,7 @@
 github.com/antlr4-go/antlr/v4 v4.13.1 h1:SqQKkuVZ+zWkMMNkjy5FZe5mr5WURWnlpmOuzYWrPrQ=
 github.com/antlr4-go/antlr/v4 v4.13.1/go.mod h1:GKmUxMtwp6ZgGwZSva4eWPC5mS6vUAmOABFgjdkM7Nw=
-github.com/coreruleset/seclang_parser v0.3.2 h1:joJJHE/ZypVlF2wrwDaeiALk7cpEqgRyY0QaNY16z7A=
-github.com/coreruleset/seclang_parser v0.3.2/go.mod h1:76tzWdJ918SPf5TFhoBdNLBYWv1Rgna/OaQP3Ui+4tc=
+github.com/coreruleset/seclang_parser v0.3.3 h1:apIeqnvfNvoLz2+SfbswaVJBDNfdu3Q21HJQGcne7A8=
+github.com/coreruleset/seclang_parser v0.3.3/go.mod h1:VLzDwM+oui/Kpw1BR6Ejtl8AbqYcsVmN1USBiUaAZMA=
 github.com/magefile/mage v1.17.2 h1:fyXVu1eadI8Ap1HCCNgEhJ5McIWiYhLR8uol64ZZc40=
 github.com/magefile/mage v1.17.2/go.mod h1:Yj51kqllmsgFpvvSzgrZPK9WtluG3kUhFaBUVLo4feA=
 github.com/stretchr/testify v1.12.1 h1:EuwCh5fleGS7H32xRwO3wRGT7DxrDhLAT6FF8MpWDWE=
